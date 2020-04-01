@@ -14,17 +14,26 @@ berikut adalah codingannya:
 ![image](https://user-images.githubusercontent.com/62318131/78158705-c85bbf00-746b-11ea-882c-461fe4a3b0b3.png)
 perlu di perhatikan bahwa untuk membuat navigasi, kita harus membuat routingLink-nya pada masing-masing component. for example: <li><a href="" routerLink="/home"> HOME </a></li> .
 
+
 4. selanjutnya kita akan me-routing component home, student, dan teacher. perlu di perhatikan pada file app.routing.moudule.ts ada penambahan sintaks. untuk lebih jelasnya perhatikanlah gambar di bawah ini ada beberapa kalimat yang di highlight. sintak-sintak yang di highlight itulah lah yang penting.
+
 ![image](https://user-images.githubusercontent.com/62318131/78158717-cc87dc80-746b-11ea-983e-41bf84e41d58.png)
 
+
 5. kemudian membuka file app.component.ts lalu inputkan template url sesuai alamat url yang ingin di tampilkan.
+
 ![image](https://user-images.githubusercontent.com/62318131/78158730-d0b3fa00-746b-11ea-9dc5-70543cd209e8.png)
 
+
+
 6. lalu bukalah file app.module.ts perhatikanlah gambar di bawah ini. komponen-komponen yang tadinya telah dibuat, harus di import ke dalam file app.module.ts untuk lebih jelasnya lihatlah gambar di bawah ini:
+
 ![image](https://user-images.githubusercontent.com/62318131/78158743-d4e01780-746b-11ea-899c-feef468f81d3.png)
 
 
 ![image](https://user-images.githubusercontent.com/62318131/78158760-d8739e80-746b-11ea-9e00-241a7ffd138b.png)
+
+
 ![image](https://user-images.githubusercontent.com/62318131/78158774-dc9fbc00-746b-11ea-87d0-95b32a1d3237.png)
 ![image](https://user-images.githubusercontent.com/62318131/78158790-e45f6080-746b-11ea-94fb-dd0cae06f7dc.png)
 ![image](https://user-images.githubusercontent.com/62318131/78158811-e9bcab00-746b-11ea-8685-b72834c3b75e.png)
