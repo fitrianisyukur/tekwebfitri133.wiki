@@ -5,14 +5,22 @@ Langkah-langkah dalam membuat navigasi:
 1. mengakses (mengaktifkan) localhost:4200 terlebih dahulu. 
 ![image](https://user-images.githubusercontent.com/62318131/78155333-86307e80-7467-11ea-8cd4-0f94045ddef1.png)
 
-2. kemudian membuat halaman pages home,pages student, dan pages teacher. component-component tersebut yang nantinya akan menjadi navigasi. untuk membuat halaman-halaman tersebut di butuhkan aplikasi git bash. sintaknya adalah ng generate component pages/home, ng generate component pages/student, ng generate component pages/teacher.
+2. kemudian membuat halaman pages home,pages student, dan pages teacher.
+component-component tersebut yang nantinya akan menjadi navigasi. 
+untuk membuat halaman-halaman tersebut di butuhkan aplikasi git bash. 
+sintaknya adalah ng generate component pages/home, ng generate component pages/student, 
+ng generate component pages/teacher.
 untuk lebih jelasnya lihatlah gambar di bawah ini:
 
 ![image](https://user-images.githubusercontent.com/62318131/78158692-c4c83800-746b-11ea-8a08-4736363e447b.png)
+
+
 setelah selesai di buat, maka folder akan otomatis terinstall.
 
-3. lalu kita membuka folder src, kemudian kita drug ke aplikasi sublime.selanjutnya kita membuat halaman utama dengan format html, untuk di tampilkan pada layar komputer. 
+3. lalu kita membuka folder src, kemudian kita drug ke aplikasi sublime.
+selanjutnya kita membuat halaman utama dengan format html, untuk di tampilkan pada layar komputer. 
 berikut adalah codingannya: 
+
 ![image](https://user-images.githubusercontent.com/62318131/78158705-c85bbf00-746b-11ea-882c-461fe4a3b0b3.png)
 
 perlu di perhatikan bahwa untuk membuat navigasi, kita harus membuat routingLink-nya pada masing-masing component. 
