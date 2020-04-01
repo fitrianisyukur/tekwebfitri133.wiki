@@ -4,6 +4,7 @@ Nim: 1800016133
 Langkah-langkah dalam membuat navigasi:
 1. mengakses (mengaktifkan) localhost:4200 via cmd terlebih dahulu.
 kemudian membuka lagi lewat chrome/mozila.
+
 ![image](https://user-images.githubusercontent.com/62318131/78155333-86307e80-7467-11ea-8cd4-0f94045ddef1.png)
 
 2. kemudian membuat halaman pages home,pages student, dan pages teacher.
@@ -24,8 +25,8 @@ berikut adalah codingannya:
 
 ![image](https://user-images.githubusercontent.com/62318131/78158705-c85bbf00-746b-11ea-882c-461fe4a3b0b3.png)
 
+
 perlu di perhatikan bahwa untuk membuat navigasi, kita harus membuat routingLink-nya pada masing-masing component. 
-for example: <*li><a href="" routerLink="/home"> HOME </a></li*>.
 
 
 4. selanjutnya kita akan me-routing component home, student, dan teacher. perlu di perhatikan pada file app.routing.moudule.ts ada penambahan sintaks. 
