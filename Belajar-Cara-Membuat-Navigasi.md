@@ -1,5 +1,7 @@
-Nama: FItriani Syukur
-Nim: 1800016133
+**Nama: FItriani Syukur**
+**Nim: 1800016133**
+**Kelas Praktikum: D**
+**Kelas Teori: C**
 
 Langkah-langkah dalam membuat navigasi:
 1. mengakses (mengaktifkan) localhost:4200 via cmd terlebih dahulu.
